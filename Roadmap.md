@@ -1,12 +1,9 @@
-** RnD
-
+## RnD
 Text recognition from image
 
-** Dev
-
+## Dev
 Server init
 Car registration. VIN data saving
 
-** Design
-
+## Design
 Overall
